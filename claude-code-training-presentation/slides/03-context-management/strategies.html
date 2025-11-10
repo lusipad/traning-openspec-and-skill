@@ -1,0 +1,65 @@
+<section>
+  <h2>三种上下文管理策略</h2>
+
+  <table style="width: 100%; margin-top: 40px; font-size: 0.75em;">
+    <thead>
+      <tr>
+        <th>策略</th>
+        <th>适用场景</th>
+        <th>命令</th>
+        <th>可靠性</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>简单重启</strong></td>
+        <td>小任务、快速迭代</td>
+        <td><code class="command-hint">/clear</code> + <code class="command-hint">/catchup</code></td>
+        <td><span style="color: #4ec9b0;">⭐⭐⭐</span></td>
+      </tr>
+      <tr>
+        <td><strong>文档记忆法</strong></td>
+        <td>大任务、复杂项目</td>
+        <td>写 .md → <code class="command-hint">/clear</code> → 读 .md</td>
+        <td><span style="color: #4ec9b0;">⭐⭐⭐⭐⭐</span></td>
+      </tr>
+      <tr>
+        <td><strong>自动压缩</strong></td>
+        <td>❌ 不推荐</td>
+        <td><code class="command-hint">/compact</code></td>
+        <td><span style="color: #f48771;">⭐</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="two-columns" style="margin-top: 50px;">
+    <div class="callout success">
+      <div class="callout-title">✅ 推荐:文档记忆法</div>
+      <ul style="font-size: 0.85em;">
+        <li>最可靠的方法</li>
+        <li>完全可控</li>
+        <li>易于调试</li>
+        <li>支持长期任务</li>
+      </ul>
+    </div>
+
+    <div class="callout danger">
+      <div class="callout-title">❌ 避免:自动压缩</div>
+      <ul style="font-size: 0.85em;">
+        <li>信息丢失</li>
+        <li>难以预测</li>
+        <li>可能引入错误</li>
+        <li>调试困难</li>
+      </ul>
+    </div>
+  </div>
+
+  <aside class="notes">
+    详细对比三种策略:
+    - 简单重启适合日常小任务
+    - 文档记忆法是企业级最佳实践
+    - 自动压缩看起来方便,实际很危险
+    - 强调文档记忆法的重要性
+    - 下一页会详细演示文档记忆法
+  </aside>
+</section>

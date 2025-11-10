@@ -1,0 +1,61 @@
+<section>
+  <h2>CLAUDE.md 反模式</h2>
+
+  <div class="two-columns" style="margin-top: 40px;">
+    <div>
+      <h3 style="color: #f48771;">❌ 错误示例</h3>
+      <code-editor-demo filename="CLAUDE.md" language="markdown">
+# 项目指南
+
+## 文档
+@docs/api.md
+@docs/architecture.md
+@docs/guidelines.md
+
+## 规则
+Never use --foo-bar
+Never commit without tests
+Never push to main
+      </code-editor-demo>
+      <div style="margin-top: 20px; font-size: 0.8em;">
+        <p style="color: #f48771;">⚠️ 问题:</p>
+        <ul style="font-size: 0.9em;">
+          <li>@ 引用每次嵌入完整文件</li>
+          <li>只说"绝不"会让智能体卡住</li>
+          <li>消耗大量 Token</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="color: #4ec9b0;">✅ 正确示例</h3>
+      <code-editor-demo filename="CLAUDE.md" language="markdown">
+# 项目指南
+
+## 常见问题
+遇到 FooBarError 时，参见 docs/api.md
+
+## 规则
+- 绝不使用 --foo-bar，改用 --baz
+- 提交前必须通过测试，运行: npm test
+- 只能通过 PR 合并到 main
+      </code-editor-demo>
+      <div style="margin-top: 20px; font-size: 0.8em;">
+        <p style="color: #4ec9b0;">✅ 优势:</p>
+        <ul style="font-size: 0.9em;">
+          <li>指引而非嵌入</li>
+          <li>提供替代方案</li>
+          <li>具体可执行</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <aside class="notes">
+    详细对比正确和错误的 CLAUDE.md 写法:
+    - @ 引用是最常见的错误
+    - "Never" 应该改为 "改用..."
+    - 给出具体的操作指导
+    - 这些是真实项目中的常见问题
+  </aside>
+</section>

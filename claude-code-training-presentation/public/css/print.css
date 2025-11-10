@@ -1,0 +1,88 @@
+/**
+ * PDF 导出专用样式
+ * 当使用 ?print-pdf 参数时加载
+ */
+
+@media print {
+  /* 移除背景和阴影 */
+  body {
+    background: #fff;
+  }
+
+  .reveal {
+    background: #fff;
+  }
+
+  .reveal .slides section {
+    page-break-after: always;
+    page-break-inside: avoid;
+  }
+
+  /* 确保代码块不被切断 */
+  .reveal pre {
+    page-break-inside: avoid;
+  }
+
+  .reveal pre code {
+    max-height: none;
+    overflow: visible;
+  }
+
+  /* 确保表格不被切断 */
+  .reveal table {
+    page-break-inside: avoid;
+  }
+
+  /* 确保图片不被切断 */
+  .reveal img {
+    page-break-inside: avoid;
+    max-height: 500px;
+  }
+
+  /* 隐藏控制元素 */
+  .reveal .controls,
+  .reveal .progress,
+  .reveal .slide-number {
+    display: none !important;
+  }
+
+  /* 优化打印字体 */
+  .reveal {
+    font-size: 20px;
+  }
+
+  .reveal h1 {
+    font-size: 2em;
+  }
+
+  .reveal h2 {
+    font-size: 1.5em;
+  }
+
+  .reveal h3 {
+    font-size: 1.2em;
+  }
+
+  /* 确保自定义组件正确打印 */
+  terminal-demo,
+  code-editor-demo,
+  comparison-table {
+    page-break-inside: avoid;
+  }
+
+  /* 避免列表被切断 */
+  .reveal ul,
+  .reveal ol {
+    page-break-inside: avoid;
+  }
+
+  /* 避免标注框被切断 */
+  .callout {
+    page-break-inside: avoid;
+  }
+
+  /* 避免卡片被切断 */
+  .card {
+    page-break-inside: avoid;
+  }
+}

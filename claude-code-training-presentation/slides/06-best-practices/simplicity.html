@@ -1,0 +1,39 @@
+<section>
+  <h2>简单性至上决策树</h2>
+
+  <div class="timeline" style="margin-top: 50px; font-size: 0.9em;">
+    <div class="timeline-item">
+      <div class="timeline-title">问题</div>
+      <div class="timeline-content">需要解决的任务</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-title">单次调用够吗?</div>
+      <div class="timeline-content">是 → ✅ 直接完成</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-title">简单循环够吗?</div>
+      <div class="timeline-content">是 → ✅ 使用循环</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-title">智能体工作流够吗?</div>
+      <div class="timeline-content">是 → ✅ 串行工作流</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-title">多智能体</div>
+      <div class="timeline-content">⚠️ 最后选择</div>
+    </div>
+  </div>
+
+  <div class="callout warning" style="margin-top: 50px;">
+    <div class="callout-title">⚠️ 核心原则</div>
+    <p>每增加一层复杂度,可观测性和调试难度都会显著增加。只在必要时增加复杂度。</p>
+  </div>
+
+  <aside class="notes">
+    简单性至上的决策流程:
+    - 从最简单的方案开始
+    - 只在必要时增加复杂度
+    - 复杂度带来维护成本
+    - 这是工程智慧
+  </aside>
+</section>

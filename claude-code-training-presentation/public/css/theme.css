@@ -1,0 +1,278 @@
+/**
+ * Claude Code 培训演示自定义主题
+ * 基于深色主题,使用品牌色彩
+ */
+
+/* 全局变量 */
+:root {
+  --primary-color: #569cd6;
+  --secondary-color: #4ec9b0;
+  --accent-color: #dcdcaa;
+  --warning-color: #ce9178;
+  --danger-color: #f48771;
+  --bg-dark: #1e1e1e;
+  --bg-darker: #252526;
+  --text-color: #d4d4d4;
+  --text-muted: #858585;
+}
+
+/* 覆盖 Reveal.js 默认样式 */
+.reveal {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Helvetica Neue', sans-serif;
+  font-size: 38px;
+  font-weight: normal;
+  color: var(--text-color);
+}
+
+.reveal .slides {
+  text-align: left;
+}
+
+/* 标题样式 */
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4,
+.reveal h5,
+.reveal h6 {
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: normal;
+  text-transform: none;
+  margin: 0 0 20px 0;
+  color: var(--primary-color);
+}
+
+.reveal h1 {
+  font-size: 2.5em;
+  text-align: center;
+}
+
+.reveal h2 {
+  font-size: 1.8em;
+}
+
+.reveal h3 {
+  font-size: 1.4em;
+}
+
+/* 段落和文本 */
+.reveal p {
+  margin: 20px 0;
+  line-height: 1.6;
+}
+
+.reveal strong,
+.reveal b {
+  font-weight: bold;
+  color: var(--accent-color);
+}
+
+.reveal em,
+.reveal i {
+  font-style: italic;
+  color: var(--secondary-color);
+}
+
+/* 列表样式 */
+.reveal ul,
+.reveal ol {
+  margin: 0 0 0 1em;
+  line-height: 1.8;
+}
+
+.reveal li {
+  margin-bottom: 0.5em;
+}
+
+.reveal ul ul,
+.reveal ul ol,
+.reveal ol ol,
+.reveal ol ul {
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
+
+/* 代码块样式 */
+.reveal pre {
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
+  margin: 20px 0;
+  font-size: 0.65em;
+}
+
+.reveal code {
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  padding: 2px 6px;
+  background: rgba(110, 118, 129, 0.2);
+  border-radius: 3px;
+  color: var(--accent-color);
+}
+
+.reveal pre code {
+  padding: 20px;
+  max-height: 600px;
+  overflow: auto;
+}
+
+/* 引用块 */
+.reveal blockquote {
+  box-shadow: none;
+  border-left: 4px solid var(--primary-color);
+  background: rgba(86, 156, 214, 0.1);
+  padding: 20px 30px;
+  margin: 20px 0;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+/* 链接样式 */
+.reveal a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.reveal a:hover {
+  color: var(--secondary-color);
+  text-decoration: underline;
+}
+
+/* 表格样式 */
+.reveal table {
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+.reveal table th {
+  font-weight: bold;
+  background: var(--bg-darker);
+  padding: 12px 20px;
+  border: 1px solid #444;
+}
+
+.reveal table td {
+  padding: 10px 20px;
+  border: 1px solid #444;
+}
+
+.reveal table tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* 图片样式 */
+.reveal img {
+  max-width: 95%;
+  max-height: 600px;
+  margin: 20px auto;
+  display: block;
+}
+
+/* 分区样式 */
+.reveal section {
+  /* 避免内容被固定高度裁切，允许自然增长并可滚动 */
+  min-height: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  /* 顶部对齐以减少底部控件覆盖，并为底部控件留出空间 */
+  justify-content: flex-start;
+  overflow: auto;
+  padding-bottom: 48px;
+}
+
+/* 改善长文本在小屏或缩放情况下的换行表现 */
+.reveal p,
+.reveal li {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* 标题页特殊样式 */
+.reveal section.title-slide {
+  text-align: center;
+}
+
+.reveal section.title-slide h1 {
+  font-size: 3em;
+  margin-bottom: 30px;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* 进度条样式 */
+.reveal .progress {
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--primary-color);
+}
+
+/* 控制按钮样式 */
+.reveal .controls {
+  color: var(--primary-color);
+}
+
+/* 幻灯片编号样式 */
+.reveal .slide-number {
+  color: var(--text-muted);
+  background: rgba(0, 0, 0, 0.4);
+  padding: 5px 10px;
+  border-radius: 3px;
+}
+
+/* 高亮文本样式 */
+.reveal .highlight {
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+.reveal .success {
+  color: var(--secondary-color);
+}
+
+.reveal .warning {
+  color: var(--warning-color);
+}
+
+.reveal .danger {
+  color: var(--danger-color);
+}
+
+/* 两栏布局 */
+.reveal .two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* 三栏布局 */
+.reveal .three-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+/* 居中容器 */
+.reveal .centered {
+  text-align: center;
+}
+
+/* 片段动画 */
+.reveal .fragment.highlight-current-blue.visible {
+  color: var(--primary-color);
+}
+
+.reveal .fragment.highlight-current-green.visible {
+  color: var(--secondary-color);
+}
+
+/* 响应式调整 */
+@media screen and (max-width: 768px) {
+  .reveal .two-columns,
+  .reveal .three-columns {
+    grid-template-columns: 1fr;
+  }
+}

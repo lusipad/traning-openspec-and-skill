@@ -1,0 +1,29 @@
+<section>
+  <h2>Skills vs MCP</h2>
+
+  <blockquote style="font-size: 1.4em; text-align: center; margin: 60px auto; max-width: 700px;">
+    <strong style="color: #569cd6;">Skills > MCP<br>(大多数场景)</strong>
+  </blockquote>
+
+  <div class="callout danger" style="margin-top: 60px;">
+    <div class="callout-title">❌ MCP 反模式</div>
+    <code-editor-demo filename="mcp-server.ts" language="typescript">
+// 臃肿的 API 镜像
+read_thing_a()
+read_thing_b()
+read_thing_c()
+update_thing_d()
+delete_thing_e()
+... // 20+ 个工具
+    </code-editor-demo>
+    <p style="margin-top: 20px;">这种设计会导致上下文爆炸和维护困难</p>
+  </div>
+
+  <aside class="notes">
+    Skills 和 MCP 的对比:
+    - MCP 被过度使用了
+    - 很多场景 Skills 更适合
+    - MCP 应该是简单的安全网关
+    - 下一页讲 MCP 的正确定位
+  </aside>
+</section>

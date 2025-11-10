@@ -1,0 +1,55 @@
+<section>
+  <h2>多智能体两种模式</h2>
+
+  <div class="two-columns" style="margin-top: 40px;">
+    <div>
+      <h3 style="color: #569cd6;">智能体工作流 (串行)</h3>
+      <div style="margin-top: 30px; font-size: 0.85em;">
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">A</div>
+            <div class="step-title">完成</div>
+          </div>
+          <div class="step">
+            <div class="step-number">B</div>
+            <div class="step-title">完成</div>
+          </div>
+          <div class="step">
+            <div class="step-number">C</div>
+            <div class="step-title">完成</div>
+          </div>
+        </div>
+        <p style="margin-top: 30px;">每个都是独立闭环</p>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="color: #4ec9b0;">多智能体 (并行)</h3>
+      <div style="margin-top: 30px; font-size: 0.85em;">
+        <div style="text-align: center;">
+          <div style="margin-bottom: 20px;">父智能体</div>
+          <div style="display: flex; justify-content: space-around; font-size: 0.8em;">
+            <div>子1</div>
+            <div>子2</div>
+            <div>子3</div>
+            <div>子4</div>
+          </div>
+        </div>
+        <p style="margin-top: 30px;">同时工作,需要协调</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="callout warning" style="margin-top: 50px;">
+    <div class="callout-title">⚠️ 选择建议</div>
+    <p>大多数情况下串行工作流就够了。只有在真正需要并行处理大量独立任务时才考虑多智能体。</p>
+  </div>
+
+  <aside class="notes">
+    两种模式的对比:
+    - 串行更简单可控
+    - 并行适合大规模任务
+    - 不要为了并行而并行
+    - 选择合适的复杂度
+  </aside>
+</section>

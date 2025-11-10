@@ -1,0 +1,58 @@
+<section>
+  <h2>子代理 - 慎用</h2>
+
+  <table style="width: 100%; margin-top: 40px; font-size: 0.7em;">
+    <thead>
+      <tr>
+        <th style="width: 30%;">方面</th>
+        <th>理论优势</th>
+        <th>实际问题</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>上下文管理</strong></td>
+        <td style="color: #4ec9b0;">节省父代理上下文</td>
+        <td style="color: #f48771;">子代理访问受限</td>
+      </tr>
+      <tr>
+        <td><strong>任务隔离</strong></td>
+        <td style="color: #4ec9b0;">专注单一任务</td>
+        <td style="color: #f48771;">工作流过于僵化</td>
+      </tr>
+      <tr>
+        <td><strong>并行处理</strong></td>
+        <td style="color: #4ec9b0;">可以并行执行</td>
+        <td style="color: #f48771;">协调成本高</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="two-columns" style="margin-top: 50px;">
+    <div class="callout info">
+      <div class="callout-title">✅ 更好选择</div>
+      <ul style="font-size: 0.85em;">
+        <li>使用 <code>Task(...)</code> 功能</li>
+        <li>"主-克隆"模式</li>
+        <li>完整上下文访问</li>
+      </ul>
+    </div>
+
+    <div class="callout warning">
+      <div class="callout-title">⚠️ 何时考虑子代理</div>
+      <ul style="font-size: 0.85em;">
+        <li>明确的安全隔离需求</li>
+        <li>严格的资源限制</li>
+        <li>独立的工具集</li>
+      </ul>
+    </div>
+  </div>
+
+  <aside class="notes">
+    子代理的真相:
+    - 理论上很美好，实践中问题多
+    - 主要问题是访问限制和工作流僵化
+    - Task 功能通常是更好的选择
+    - 除非有特殊需求，否则避免使用
+  </aside>
+</section>

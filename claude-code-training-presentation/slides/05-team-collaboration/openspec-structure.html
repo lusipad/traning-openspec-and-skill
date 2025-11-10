@@ -1,0 +1,40 @@
+<section>
+  <h2>OpenSpec 文件结构</h2>
+
+  <code-editor-demo filename="项目结构" language="bash" style="margin-top: 40px; font-size: 0.65em;">
+openspec/
+├── changes/          # 提议的变更
+│   └── add-feature/
+│       ├── proposal.md    # 为什么、是什么、影响
+│       ├── design.md      # 技术设计文档
+│       ├── tasks.md       # 实施任务清单
+│       └── specs/         # 相关规范引用
+├── specs/            # 已构建的规范
+│   └── auth/
+│       └── spec.md
+└── archive/          # 已完成的变更
+    └── 2024-01/
+        └── add-login/
+  </code-editor-demo>
+
+  <div class="two-columns" style="margin-top: 40px; font-size: 0.85em;">
+    <div class="callout info">
+      <div class="callout-title">📝 proposal.md</div>
+      <p>Why / What / Impact 三部分,明确变更意图</p>
+    </div>
+
+    <div class="callout success">
+      <div class="callout-title">✅ tasks.md</div>
+      <p>详细的任务清单,指导实施过程</p>
+    </div>
+  </div>
+
+  <aside class="notes">
+    OpenSpec 目录结构:
+    - 清晰的三层结构
+    - changes 是工作区
+    - specs 是最终规范
+    - archive 是历史记录
+    - 所有变更都可追溯
+  </aside>
+</section>

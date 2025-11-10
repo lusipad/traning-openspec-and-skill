@@ -1,0 +1,45 @@
+<section>
+  <h2>OpenSpec 概览</h2>
+
+  <h3 style="text-align: center; margin-top: 40px; color: #569cd6;">三阶段工作流</h3>
+
+  <div class="card-grid" style="margin-top: 50px;">
+    <div class="card">
+      <div class="card-title">1️⃣ 创建提案</div>
+      <div class="card-content">
+        <terminal-demo style="font-size: 0.7em;">
+          <command>/openspec:proposal add-feature</command>
+          <output>创建 proposal.md 和 design.md</output>
+        </terminal-demo>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">2️⃣ 实施变更</div>
+      <div class="card-content">
+        <terminal-demo style="font-size: 0.7em;">
+          <command>/openspec:apply add-feature</command>
+          <output>按任务清单执行变更</output>
+        </terminal-demo>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">3️⃣ 归档变更</div>
+      <div class="card-content">
+        <terminal-demo style="font-size: 0.7em;">
+          <command>/openspec:archive</command>
+          <output>移动到 archive/ 目录</output>
+        </terminal-demo>
+      </div>
+    </div>
+  </div>
+
+  <aside class="notes">
+    OpenSpec 工作流简介:
+    - 三个简单的阶段
+    - 每个阶段都有明确的输出
+    - 下一页详细介绍核心价值
+    - 适合迭代式开发
+  </aside>
+</section>

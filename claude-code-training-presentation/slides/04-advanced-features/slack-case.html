@@ -1,0 +1,53 @@
+<section>
+  <h2>Slack 案例对比</h2>
+
+  <div class="two-columns" style="margin-top: 40px; font-size: 0.75em;">
+    <div>
+      <h3 style="color: #f48771;">❌ 错误方式 (3 次调用)</h3>
+      <code-editor-demo filename="bad-api.ts">
+// 第1次：获取对话，只返回 ID
+const conv = load_slack_conversation();
+// 返回: {userIds: [...], channelIds: [...]}
+
+// 第2次：转换用户 ID
+const users = turn_user_id_into_username(
+  conv.userIds
+);
+
+// 第3次：转换频道 ID
+const channels = turn_channel_id_into_channel_name(
+  conv.channelIds
+);
+      </code-editor-demo>
+    </div>
+
+    <div>
+      <h3 style="color: #4ec9b0;">✅ 正确方式 (1 次调用)</h3>
+      <code-editor-demo filename="good-api.ts">
+// 一次性获取完整渲染的对话
+const conv = get_slack_conversation_rendered();
+
+// 返回:
+// {
+//   messages: [
+//     {user: "张三", channel: "#开发", text: "..."},
+//     {user: "李四", channel: "#开发", text: "..."}
+//   ]
+// }
+      </code-editor-demo>
+    </div>
+  </div>
+
+  <div class="callout success" style="margin-top: 50px;">
+    <div class="callout-title">🎯 底线</div>
+    <p>不要让智能体做你自己都觉得糟糕的操作。</p>
+  </div>
+
+  <aside class="notes">
+    Slack 案例是真实的反面教材:
+    - 错误方式需要3次 API 调用
+    - 正确方式一次返回人类可读的数据
+    - 这个原则适用于所有工具设计
+    - 强调"映射 UI"而不是"映射 API"
+  </aside>
+</section>

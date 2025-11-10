@@ -1,0 +1,40 @@
+<section>
+  <h2>Hooks 最佳实践</h2>
+
+  <div class="two-columns" style="margin-top: 50px;">
+    <div class="callout success">
+      <div class="callout-title">✅ 提交时阻塞</div>
+      <p><strong>推荐方式</strong></p>
+      <ul style="font-size: 0.85em; margin-top: 15px;">
+        <li>让智能体完成整个计划</li>
+        <li>在最终提交时检查结果</li>
+        <li>智能体有完整的工作自由</li>
+        <li>提供清晰的反馈</li>
+      </ul>
+    </div>
+
+    <div class="callout danger">
+      <div class="callout-title">❌ 写入时阻塞</div>
+      <p><strong>不推荐</strong></p>
+      <ul style="font-size: 0.85em; margin-top: 15px;">
+        <li>每次文件操作都中断</li>
+        <li>智能体会感到迷惑</li>
+        <li>挫败感导致性能下降</li>
+        <li>工作流被频繁打断</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout info" style="margin-top: 50px;">
+    <div class="callout-title">💡 核心原则</div>
+    <p>让智能体自由工作，只在关键决策点进行拦截。就像代码审查，而不是每行都过问。</p>
+  </div>
+
+  <aside class="notes">
+    Hooks 使用的黄金规则:
+    - 阻塞点要少而精
+    - 在工作流结束时检查，不要中途打断
+    - 类比：代码审查 vs 结对编程
+    - 过度使用 Hooks 会降低体验
+  </aside>
+</section>

@@ -1,0 +1,25 @@
+{
+  "name": "claude-code-training-presentation",
+  "version": "1.0.0",
+  "description": "Claude Code 实践培训演示文稿系统",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "claude-code",
+    "training",
+    "presentation",
+    "reveal.js"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "reveal.js": "^5.1.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}

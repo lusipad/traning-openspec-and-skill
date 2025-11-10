@@ -1,0 +1,46 @@
+<section>
+  <h2>settings.json 关键配置</h2>
+
+  <h3 style="margin-top: 30px; color: #569cd6;">企业级设置示例</h3>
+
+  <code-editor-demo filename="settings.json" language="json" style="margin-top: 30px; font-size: 0.6em;">
+{
+  "ANTHROPIC_API_KEY": "sk-ant-...",
+  // 建议使用按量付费,避免 1:100 差异
+
+  "MCP_TOOL_TIMEOUT": 120000,
+  // 适应长时间命令 (默认 60s)
+
+  "MAX_TOKENS": 4096,
+  // 控制单次响应长度
+
+  "permissions": [
+    {"type": "bash", "allow": ["git", "npm"]},
+    {"type": "write", "allow": ["src/**"]}
+  ],
+  // 定期审计权限配置
+
+  "hooks": {
+    "preToolUse": "./hooks/check-tests.sh"
+  }
+}
+  </code-editor-demo>
+
+  <div class="callout warning" style="margin-top: 40px; font-size: 0.85em;">
+    <div class="callout-title">⚠️ 重要提示</div>
+    <ul>
+      <li>定期审查权限配置,遵循最小权限原则</li>
+      <li>调整 timeout 适应你的工具链</li>
+      <li>考虑使用环境变量管理密钥</li>
+    </ul>
+  </div>
+
+  <aside class="notes">
+    settings.json 配置要点:
+    - API 密钥管理
+    - Timeout 设置很重要
+    - 权限配置要审慎
+    - 根据团队需求调整
+    - 可以版本化管理(去除密钥)
+  </aside>
+</section>

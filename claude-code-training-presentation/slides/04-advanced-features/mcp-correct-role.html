@@ -1,0 +1,42 @@
+<section>
+  <h2>MCP 的正确定位</h2>
+
+  <blockquote style="font-size: 1.2em; text-align: center; margin: 50px auto; max-width: 800px;">
+    <strong style="color: #4ec9b0;">简单的安全网关<br>管理认证和边界</strong>
+  </blockquote>
+
+  <div class="two-columns" style="margin-top: 60px;">
+    <div>
+      <h3 style="color: #f48771;">❌ 错误设计</h3>
+      <ul class="icon-list cross" style="font-size: 0.8em;">
+        <li>20+ 个细粒度工具</li>
+        <li>镜像完整 API</li>
+        <li>复杂的业务逻辑</li>
+        <li>多层数据转换</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 style="color: #4ec9b0;">✅ 正确设计</h3>
+      <ul class="icon-list check" style="font-size: 0.8em;">
+        <li>少量强大工具 (3-5个)</li>
+        <li>download_raw_data(filters)</li>
+        <li>take_sensitive_action(args)</li>
+        <li>execute_code_in_environment(code)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout success" style="margin-top: 50px;">
+    <div class="callout-title">💡 设计理念</div>
+    <p>MCP 应该提供原始数据和基础能力，让智能体编写代码来处理复杂逻辑。</p>
+  </div>
+
+  <aside class="notes">
+    MCP 的正确定位:
+    - 作为安全网关，不是业务层
+    - 提供少量强大的工具
+    - 让智能体通过代码来组合功能
+    - 符合"脚本化"的核心原则
+  </aside>
+</section>

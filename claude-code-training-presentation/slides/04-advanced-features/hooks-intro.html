@@ -1,0 +1,39 @@
+<section>
+  <h2>Hooks - 确定性规则</h2>
+
+  <comparison-table style="margin-top: 50px;">
+    <header>
+      <col>CLAUDE.md</col>
+      <col>Hooks</col>
+    </header>
+    <row>
+      <cell>"应该做"(建议)</cell>
+      <cell status="yes">"必须做"(强制)</cell>
+    </row>
+    <row>
+      <cell>智能体可以忽略</cell>
+      <cell status="yes">系统级强制执行</cell>
+    </row>
+    <row>
+      <cell>上下文指导</cell>
+      <cell status="yes">确定性阻塞</cell>
+    </row>
+  </comparison-table>
+
+  <div class="callout success" style="margin-top: 50px;">
+    <div class="callout-title">🎯 企业实战案例</div>
+    <ul style="font-size: 0.9em;">
+      <li><strong>PreToolUse Hook</strong>: 工具调用前检查</li>
+      <li><strong>提交前测试</strong>: 确保测试通过才能提交</li>
+      <li><strong>强制测试-修复循环</strong>: 自动化质量保证</li>
+    </ul>
+  </div>
+
+  <aside class="notes">
+    Hooks 是比 CLAUDE.md 更强的约束:
+    - CLAUDE.md 是建议,Hooks 是强制
+    - 适合关键的质量门禁
+    - 企业环境中非常重要
+    - 下一页会讲最佳实践
+  </aside>
+</section>

@@ -1,0 +1,47 @@
+/* Fixes: layout overflow and icon/text overlap */
+
+/* Slide section: revert to Reveal's scaling layout (avoid custom overflow breaking scaling) */
+.reveal section {
+  min-height: initial !important;
+  height: initial !important;
+  justify-content: center !important;
+  overflow: visible !important;
+  padding-bottom: 0 !important;
+}
+
+/* Text wrapping for long content */
+.reveal p,
+.reveal li {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Icon list alignment and characters */
+.icon-list li::before {
+  top: 0.15em !important;
+  font-size: 1.2em !important;
+  line-height: 1 !important;
+  width: 1.2em !important;
+  text-align: center !important;
+  font-family: "Segoe UI Symbol", "Apple Color Emoji", "Noto Color Emoji", sans-serif !important;
+}
+
+ul.icon-list.check li::before { content: "\2713" !important; }
+ul.icon-list.cross li::before { content: "\2717" !important; }
+ul.icon-list.arrow li::before { content: "\2192" !important; }
+ul.icon-list.star  li::before { content: "\2605" !important; }
+
+/* Step arrow character */
+.step::after { content: "\2192" !important; }
+
+/* Quote author dash */
+.quote-author::before { content: "\2014 " !important; }
+
+/* Responsive scaling aids: reduce base font-size on smaller viewports */
+.reveal { font-size: clamp(22px, 2.2vw + 10px, 38px) !important; }
+
+/* Prevent large images/code blocks from overflowing viewport */
+.reveal img { max-height: 70vh !important; }
+.reveal pre code { max-height: 65vh !important; }
+
+/* 移除了 closing 页联系方式区块，故无需选择器隐藏 */
